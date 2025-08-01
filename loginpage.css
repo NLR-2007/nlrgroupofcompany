@@ -1,0 +1,64 @@
+*{
+    margin:0;
+    padding:0;
+}
+html,body{
+    width:100%;
+    height:100%;
+    font-family: "Poppins";
+    overflow: hidden;
+}
+
+.poppins-thin {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+#login{
+ display: flex;
+ flex-direction: column;
+ width:30em;
+ margin:0;
+ justify-content: center;
+ color: #f5f7fa;
+margin-top: 10em;
+font-size: 1em;
+border: 10px solid  #1251ce;
+padding: 20px;
+}
+h2{
+    display: flex;
+    justify-content: center;
+    font-size: 3em;
+    padding: 10px;
+}
+label{
+    font-size: 3em;
+}
+input{
+    font-size: 2.6em;
+    padding:10px;
+}
+button{
+    font-size: 3em;
+    padding: 20px;
+    margin: 40px;
+    text-decoration: none;
+    border: 3px solid green;
+    border-radius: 40px;
+    background-color: 
+}
+div button{
+    background: linear-gradient(45deg, #4681f4, #33b249);
+}
+button:hover{
+    background: linear-gradient(45deg, #33b249, #4681f4);
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    transform: scale(1.05);
+
+}
+input:hover{
+    background-color: #849fcc;
+
+    
+}
